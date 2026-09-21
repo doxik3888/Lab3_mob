@@ -18,10 +18,11 @@ void main(List<String> args) {
             ),
           ),
           child: Center(
-            child: Text("Привет! Меня зовут Дима\n Я студент группы ИСП-241",style: TextStyle(
-              fontSize: 32,
-            ),),
-            
+            child: const Image(
+              image: NetworkImage(
+                'https://flutter.github.io/assets-for-api-docs/assets/widgets/owl.jpg',
+              ),
+            ),
           ),
         ),
       ),
