@@ -13,6 +13,8 @@ void main(List<String> args) {
                 Colors.orange,
                 Colors.green,
               ],
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
             ),
           ),
           child: Center(
