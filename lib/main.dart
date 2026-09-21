@@ -1,5 +1,25 @@
 import "package:flutter/material.dart";
 
 void main(List<String> args) {
-  runApp(MaterialApp(home: Text("Hello, world")));
+  runApp(
+    MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(
+        body: Container(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              colors: [
+                Colors.white,
+                Colors.orange,
+                Colors.green,
+              ],
+            ),
+          ),
+          child: Center(
+            child: Text("Hello, world"),
+          ),
+        ),
+      ),
+    ),
+  );
 }
