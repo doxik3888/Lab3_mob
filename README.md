@@ -1,17 +1,55 @@
-# fir_app_demochkin
+## Описание проекта
+Данный проект создан в рамках лабораторной работы №3 по дисциплине, связанной с разработкой программного обеспечения.
+Цель проекта — знакомство с Flutter, изучение основных виджетов, структуры приложения и принципов создания пользовательского интерфейса.
+В ходе работы было разработано приложение «Привет, студент!», отображающее приветствие, информацию о студенте и изображение.
 
-A new Flutter project.
+## Информация об авторе
 
-## Getting Started
+- Имя: Демочкин Дмитрий Александрович
+- Группа: ИСП-21
 
-This project is a starting point for a Flutter application.
+## Используемые технологии
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter 3.x
+- Dart 3.x
+- Visual Studio Code
+- Git
+- Google Chrome
+- Платформа: Web
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Запуск проекта
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Для запуска проекта необходимо выполнить следующие действия.
+1. Склонировать репозиторий:
+```bash
+   git clone URL_ВАШЕГО_РЕПОЗИТОРИЯ
+```
+2. Перейти в папку проекта:
+```bash
+   cd first_flutter_app
+```
+3. Установить зависимости:
+```bash
+   flutter pub get
+```
+4. Запустить приложение в браузере Chrome:
+```
+   flutter run -d chrome
+```
+## Что было изучено
+
+В ходе выполнения лабораторной работы были изучены:
+
+1. Основы работы с Flutter и языком Dart.
+2. Структура Flutter-проекта.
+3. Создание и использование основных виджетов.
+4. Принципы построения дерева виджетов.
+5. Работа с Git и GitHub.
+6. Использование Hot Reload и Hot Restart.
+7. Создание градиентного фона и настройка текста.
+8. Добавление изображений с помощью Image.network().
+
+## Результат работы
+
+В результате выполнения лабораторной работы было создано Flutter-приложение, которое запускается в браузере Google Chrome.
+Были изучены основные инструменты разработки, работа с виджетами и способы оформления пользовательского интерфейса.
